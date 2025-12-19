@@ -1,7 +1,17 @@
 
 <h1>Welcome this is my project for visited. That is project name Comforty E-commerce App.</h1>
-</br>
-</br>
+```markdown
+
+# Comforty E-commerce App
+
+- **Owner / Admin:** Harsh Rajak
+- **GitHub:** https://github.com/your-github-username  (replace with your GitHub username)
+
+This repository is owned and maintained by Harsh Rajak. Provide your GitHub username to replace the placeholder.
+
+---
+
+<h1>Welcome this is my project for visited. That is project name Comforty E-commerce App.</h1>
 <h2>This project auto layout and full responsive.</h2>
 </br>
 </br>
